@@ -1,13 +1,15 @@
 :root {
   --plum: #4b1122;
   --cream: #fff6f0;
+  --lilac: #f4ebf1;
   --pink: #f7dee9;
   --shrimp: #f1b9c2;
   --rose: #c56686;
   --rose-light: #d38ca4;
-  --peach: #ffe3c2;
-  --orange: #ffb564;
-  --frame: #891b04;
+  --periwinkle: #879ff9;
+  --periwinkle-light: #c9d5ff;
+  --winter: #4a6be5;
+  --winter-dark: #455bac;
   --muted-on-dark: #f1d3dd;
   --line-on-dark: #7a2e3f;
   --white: #fff;

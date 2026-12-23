@@ -1,7 +1,5 @@
 import Section from "../components/ui/Section";
 import Button from "../components/ui/Button";
-import AppLink from "../components/ui/AppLink";
-import { telegramUser } from "../data/links";
 import { STATS } from "../data/content";
 import "./Hero.css";
 
@@ -19,17 +17,9 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero__sticker">
-          <img src="/img/logo-sticker.png" alt="Pink Shrimp" />
+          <img src="/img/hero-sticker.png" alt="Pink Shrimp" width="230" height="230" />
         </div>
       </div>
-
-      <figure className="hero__figure">
-        <img src="/img/hero-art.png" alt="Pink Shrimp" />
-        <figcaption>
-          Арт: <AppLink href={telegramUser("oddosss")}>oddosss</AppLink> · осеннее оформление сервера
-          <br />авторка изображения: alune
-        </figcaption>
-      </figure>
 
       <dl className="hero__stats">
         {STATS.map(({ value, label }) => (

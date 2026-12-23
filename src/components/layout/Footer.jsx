@@ -1,17 +1,22 @@
 import AppLink from "../ui/AppLink";
 import Button from "../ui/Button";
+import SocialIcon from "../icons/SocialIcons";
 import { LINKS, EMAIL_ADDRESS } from "../../data/links";
-import { INVITE_ARTS, BANNER_ARTS } from "../../data/content";
 import "./Footer.css";
 
-const ARTISTS = [...INVITE_ARTS, ...BANNER_ARTS];
+const SOCIALS = [
+  { label: "Telegram", href: LINKS.telegram, icon: "telegram" },
+  { label: "TikTok", href: LINKS.tiktok, icon: "tiktok" },
+  { label: "Twitch", href: LINKS.twitch, icon: "twitch" },
+  { label: "Boosty", href: LINKS.boosty, icon: "boosty" },
+];
 
 export default function Footer() {
   return (
     <footer className="footer section section--plum">
       <div className="container">
         <div className="footer__cta">
-          <img src="/img/logo.png" alt="" />
+          <img src="/img/logo.png" alt="" width="140" height="140" />
           <div>
             <h2>Готова присоединиться?</h2>
             <p>Верификация займёт 30 секунд — дальше выбирай роли и знакомься.</p>
@@ -23,7 +28,7 @@ export default function Footer() {
           <div>
             <b className="footer__brand">Pink Shrimp</b>
             <p>Женский Discord-сервер для общения и игр.</p>
-            <p>Связь:<br /><AppLink href={LINKS.email}>{EMAIL_ADDRESS}</AppLink></p>
+            <p className="footer__contact">Связь:<br /><AppLink href={LINKS.email}>{EMAIL_ADDRESS}</AppLink></p>
           </div>
           <div>
             <h5>Сервер</h5>
@@ -32,21 +37,12 @@ export default function Footer() {
           </div>
           <div>
             <h5>Мы в соцсетях</h5>
-            <AppLink href={LINKS.telegram}>Telegram</AppLink>
-            <AppLink href={LINKS.tiktok}>TikTok</AppLink>
-            <AppLink href={LINKS.twitch}>Twitch</AppLink>
-            <AppLink href={LINKS.boosty}>Boosty</AppLink>
-          </div>
-          <div>
-            <h5>Арты оформления</h5>
-            <p>
-              {ARTISTS.map(({ artist, link }, index) => (
-                <span key={artist}>
-                  {index > 0 && " · "}
-                  {link ? <AppLink href={link}>{artist}</AppLink> : artist}
-                </span>
-              ))}
-            </p>
+            {SOCIALS.map(({ label, href, icon }) => (
+              <AppLink key={label} href={href} className="footer__social">
+                <span>{label}</span>
+                <SocialIcon name={icon} />
+              </AppLink>
+            ))}
           </div>
         </div>
 

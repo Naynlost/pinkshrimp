@@ -36,12 +36,12 @@ export default function Features() {
 
         <FeatureCard
           number="02"
-          badgeTone="orange"
+          badgeTone="blue"
           title="Ивенты каждую неделю"
           text="Играем и болтаем вместе в голосовых — от квизов до настолок. Отличный шанс себя показать!"
         >
           <div className="features__chips">
-            {EVENT_TAGS.map((tag) => <Chip key={tag} tone="peach">{tag}</Chip>)}
+            {EVENT_TAGS.map((tag) => <Chip key={tag} tone="blue">{tag}</Chip>)}
           </div>
         </FeatureCard>
 
@@ -60,12 +60,12 @@ export default function Features() {
 
         <FeatureCard
           number="04"
-          badgeTone="orange"
+          badgeTone="blue"
           title="Творчество и стримы"
           text="Творческий месяц, сезонные арты от художниц сервера и наш собственный канал на Twitch, где мы играем и проводим женские турниры."
         >
-          <TextLink href={LINKS.twitch}>Наш Twitch канал</TextLink>
-          <TextLink href="#art">Смотреть арты</TextLink>
+          <TextLink href={LINKS.twitch} arrow={null}>Наш Twitch канал</TextLink>
+          <TextLink href="#art" arrow="down">Смотреть арты</TextLink>
         </FeatureCard>
       </div>
     </Section>

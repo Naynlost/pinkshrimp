@@ -6,5 +6,5 @@
 .section-header--inverted .section-header__eyebrow { color: var(--shrimp); }
 .section-header--inverted .section-header__lead { color: var(--pink); }
 
-.section-header--frame .section-header__eyebrow,
-.section-header--frame h2 { color: var(--frame); }
+.section-header--winter { color: var(--winter); }
+.section-header--winter .section-header__lead { color: var(--winter-dark); }

@@ -5,7 +5,7 @@ export default function Card({ highlighted = false, children }) {
   return <article className={`card${highlighted ? " card--highlighted" : ""}`}>{children}</article>;
 }
 
-/** tone: "pink" | "orange" */
+/** tone: "pink" | "blue" */
 export function Badge({ tone = "pink", children }) {
   return <span className={`badge badge--${tone}`}>{children}</span>;
 }

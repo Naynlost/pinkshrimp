@@ -14,8 +14,8 @@ h4 { font: 700 22px/1.25 var(--font-body); }
 .container { max-width: 1292px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 74px); }
 
 .section { padding: clamp(56px, 8vw, 112px) 0; }
+.section--lilac { background: var(--lilac); }
 .section--pink { background: var(--pink); }
-.section--peach { background: var(--peach); }
 .section--plum { background: var(--plum); color: var(--cream); }
 .section--border-top { border-top: 3px solid var(--plum); }
 .section--border-bottom { border-bottom: 3px solid var(--plum); }

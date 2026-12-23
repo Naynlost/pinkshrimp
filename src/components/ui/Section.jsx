@@ -1,5 +1,5 @@
-/** Полноширинный блок страницы. tone: "cream" | "pink" | "peach" | "plum" */
-export default function Section({ id, tone = "cream", borderTop = false, borderBottom = false, className = "", children }) {
+/** Полноширинный блок страницы. tone: "lilac" | "pink" | "plum" */
+export default function Section({ id, tone = "lilac",borderTop = false, borderBottom = false, className = "", children }) {
   const classes = [
     "section",
     `section--${tone}`,
